@@ -6,4 +6,4 @@ Welcome to the openwis-documentation wiki
 
 [Kanban Board](http://openwis.github.io/openwis-documentation/kanban/)
 
-
+[Continuous Integration](https://github.com/OpenWIS/openwis-deploy/wiki)
