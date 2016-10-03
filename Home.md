@@ -1,3 +1,15 @@
-Welcome to the openwis-documentation wiki!
+Welcome to the openwis-documentation wiki
 
-Please place the links to all wiki(s) and associated documentation here.
+[View OpenWIS Documentation](http://openwis.github.io/openwis-documentation/)
+
+[Project Backlog](http://openwis.github.io/openwis-documentation/backlog/)
+
+[Kanban Board](http://openwis.github.io/openwis-documentation/kanban/)
+
+
+
+
+
+
+http://openwis.github.io/openwis-documentation/
+
