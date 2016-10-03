@@ -7,9 +7,3 @@ Welcome to the openwis-documentation wiki
 [Kanban Board](http://openwis.github.io/openwis-documentation/kanban/)
 
 
-
-
-
-
-http://openwis.github.io/openwis-documentation/
-
