@@ -2,7 +2,7 @@ Welcome to the openwis-documentation wiki
 
 [View OpenWIS Documentation](http://openwis.github.io/openwis-documentation/)
 
-[Project Backlog](http://openwis.github.io/openwis-documentation/backlog/)
+[Project Backlog](https://github.com/OpenWIS/openwis/issues)
 
 [Kanban Board](http://openwis.github.io/openwis-documentation/kanban/)
 
